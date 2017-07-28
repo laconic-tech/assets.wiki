@@ -5,6 +5,9 @@
 ## Maven
 ## SBT
 
+# Testing
+# Logging
+
 # Frameworks
 ## akka
 ## akka-http
