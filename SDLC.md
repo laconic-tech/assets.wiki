@@ -1,7 +1,7 @@
 # Tooling
 ## Source Control
 ### Git Workflow - Hands on guide
-### Git Release and Branching strategy
+### Git Workflow - Release and Branching strategy
 
 ## Continuous Integration
 ### Jenkins
