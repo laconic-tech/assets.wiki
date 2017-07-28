@@ -1,4 +1,8 @@
 # Tooling
+
+## Issues and Change Management
+### Templates
+
 ## Source Control
 ### Git Workflow - Hands on guide
 ### Git Workflow - Release and Branching strategy
