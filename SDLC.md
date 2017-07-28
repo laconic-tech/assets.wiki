@@ -86,11 +86,11 @@ git push --force # --force is required given that we have overwritten the histor
 ```
 
 ### Git - Useful commands
-* git log: shows history of changes on our local branch
-* git fetch: refresh intermediate git repository
-* git stash: move our local changes to a temp stash
-* git stash pop: remove an item from the stash
-* git stash show: show what is on the stash
+* `git log`: shows history of changes on our local branch
+* `git fetch`: refresh intermediate git repository
+* `git stash`: move our local changes to a temp stash
+* `git stash pop`: remove an item from the stash
+* `git stash show`: show what is on the stash
 
 ## Continuous Integration
 ### Jenkins
