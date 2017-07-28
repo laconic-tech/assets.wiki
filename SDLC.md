@@ -76,7 +76,14 @@ alternatively, if you want to mark all files as resolved you can also execute:
 git add .
 git rebase --continue # move on to the next change
 ```
-
+In some particular cases, git might stop and ask you to fix conflicts but no files are shown as conflicted in this case you can execute:
+```
+git rebase --skip
+```
+Once all of your commits have been rebased then you can push your changes to origin
+```
+git push --force # --force is required given that we have overwritten the history of the branch by doing the rebase (because we've inserted commits in the history of our branch)
+```
 
 ## Continuous Integration
 ### Jenkins
