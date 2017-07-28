@@ -10,17 +10,13 @@
 ## Continuous Integration
 ### Jenkins
 
-## Building stuff
-### Scala - Maven
-### Scala - SBT
-### Python - setuptools
-
-## Publishing Artifacts
+## Artifacts
 ### Artifactory
 
-## Deploying Applications
+## Deploying
 ### Ansible
 ### Ansible Tower
+### Database Management
 
 ## Monitoring Applications
 ### Process Monitoring
