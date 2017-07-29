@@ -1,6 +1,10 @@
 # Tooling
 ## High Level View - Development Cycle
 ![](https://github.com/laconic-tech/Site/blob/master/sdlc%20workflow%20-%20feature%20branch.png?raw=true)
+
+## High Level View - Integrating Branch
+![](https://github.com/laconic-tech/Site/blob/master/sdlc%20workflow%20-%20integrate%20branch.png?raw=true)
+
 ## Issues and Change Management
 ### Templates
 
