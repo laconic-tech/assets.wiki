@@ -45,7 +45,7 @@ git status  # to see what are the files that changed
 git add .   # add any new files so that they start being tracked by git
 git commit -am "JIRA-XXX: some message regarding the changes" # to create a commit 
 ```
-It is important that just by creating a commit nothing really happens on the remote git server, for this commit to be sent to the server, it needs to be `pushed`
+It is important to note that just by creating a commit nothing really happens on the remote git server, for this commit to be sent to the server, it needs to be `pushed`
 
 To do this, execute:
 ```bash
